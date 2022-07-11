@@ -39,14 +39,17 @@ https://bsale-test-js.herokuapp.com/api/products
 ![image](https://user-images.githubusercontent.com/97109020/178173792-878bbe4a-9dba-4e8b-8ac0-f8a2b2a82be1.png)
 
 Extrae todos los productos sin condición.
+
 https://bsale-test-js.herokuapp.com/api/product/papas
 ![image](https://user-images.githubusercontent.com/97109020/178173855-672f469d-4559-484d-8220-ec65d4eef235.png)
 
 Extrae todos los productos que tengan relación con el nombre ingresado, en este ejemplo "papas".
+
 https://bsale-test-js.herokuapp.com/api/categories
 ![image](https://user-images.githubusercontent.com/97109020/178173945-8e681f89-b9b6-4c1c-a6d7-88616daf717d.png)
 
 Extrae todos los nombres de las categorías, esto se usa en el menú categorías.
+
 https://bsale-test-js.herokuapp.com/api/category/pisco
 ![image](https://user-images.githubusercontent.com/97109020/178174063-ce7a1033-e11e-4ea9-8154-45e6f2ee126f.png)
 
