@@ -1,4 +1,4 @@
-# Carpetas
+# Carpeta
 ![image](https://user-images.githubusercontent.com/97109020/178174341-3993074b-9a34-42b7-af48-663649eb9ace.png)
 
 Frontend solo cuenta con una carpeta llamada public y 3 archivos:
