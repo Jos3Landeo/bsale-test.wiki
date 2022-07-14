@@ -36,7 +36,7 @@ Archivo general app:
 
 # API
 https://bsale-test-js.herokuapp.com/api/products
-![image](https://user-images.githubusercontent.com/97109020/178907106-b36d3e0b-939c-4fa1-a02c-2020d8754cbf.png)
+![image](https://user-images.githubusercontent.com/97109020/178173792-878bbe4a-9dba-4e8b-8ac0-f8a2b2a82be1.png)
 
 Extrae todos los productos sin condición.
 
