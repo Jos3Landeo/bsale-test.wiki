@@ -8,12 +8,12 @@ Frontend solo cuenta con una carpeta llamada public y 3 archivos:
 Adicionalmente se utilizo el componente de Bootstrap.
 
 ## HTML
-![image](https://user-images.githubusercontent.com/97109020/178174553-007d84ff-9549-4ee1-aaf1-06202f9a9dec.png)
+![image](https://user-images.githubusercontent.com/97109020/178907501-12700e62-b453-46ab-b6e5-eec19a3aa0bc.png)
 
 Contempla la creación sencilla de la pagina, ya que la creación y consulta de de API's se realiza por componente JavaScript.
 
 ## Js
-![image](https://user-images.githubusercontent.com/97109020/178174637-c968b3f0-1469-47c6-af27-34df25fd0915.png)
+![image](https://user-images.githubusercontent.com/97109020/178907556-5cde0c73-6189-4e2d-9cd6-09b87407beb6.png)
 
 Contiene las consultas al servidor, en este caso por heroku mediante promesas, crea todos los componentes por mapeo de Json y filtros
 
